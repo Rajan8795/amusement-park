@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FunLand Amusement Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🎡 FunLand</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="rides.html">Rides & Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="tickets.html">Buy Tickets</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to FunLand</h1>
+      <p>Where excitement meets adventure! 🎠</p>
+      <a href="rides.html" class="btn">Explore Rides</a>
+      <a href="tickets.html" class="btn btn-tickets">Buy Tickets</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>FunLand is your ultimate destination for thrilling rides, exciting events, and unforgettable memories. Bring your family and friends for a day full of fun!</p>
+  </section>
+
+  <!-- Testimonials Carousel -->
+  <section class="testimonials" id="testimonials">
+    <h2>What Our Visitors Say</h2>
+    <div class="carousel">
+      <div class="carousel-item active">
+        <p>“Had the best day ever with my family! The roller coaster was amazing!” — Sarah</p>
+      </div>
+      <div class="carousel-item">
+        <p>“The shows were incredible, and staff was super friendly. Will come again!” — Raj</p>
+      </div>
+      <div class="carousel-item">
+        <p>“Very safe, clean, and fun for kids. Our carousel ride was the highlight.” — Meena</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer with Formspree Contact Form -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/your_form_id_here" method="POST" class="contact-form">
+      <label for="contact-name">Your Name</label>
+      <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
+
+      <label for="contact-email">Your Email</label>
+      <input type="email" id="contact-email" name="email" placeholder="Enter your email" required>
+
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" name="message" placeholder="How can we help?" rows="4"></textarea>
+
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+  </section>
+
+  <button class="back-to-top" title="Back to top">↑</button>
+
+  <footer>
+    <p>© 2025 FunLand Amusement Park | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Back to top button
+    const btn = document.querySelector('.back-to-top');
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        btn.classList.add('show');
+      } else {
+        btn.classList.remove('show');
+      }
+    });
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Simple carousel (auto slide)
+    let carouselIndex = 0;
+    const items = document.querySelectorAll('.carousel-item');
+    function showCarouselItem(index) {
+      items.forEach((el, i) => {
+        el.classList.toggle('active', i === index);
+      });
+    }
+    function autoCarousel() {
+      carouselIndex = (carouselIndex + 1) % items.length;
+      showCarouselItem(carouselIndex);
+    }
+    setInterval(autoCarousel, 4000);
+  </script>
+
+</body>
+</html>

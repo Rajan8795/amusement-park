@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Tickets - FunLand</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🎡 FunLand</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rides.html">Rides & Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="tickets.html" class="active">Buy Tickets</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="tickets">
+    <h2>Buy Tickets</h2>
+    <form action="https://formspree.io/f/your_ticket_form_id_here" method="POST" class="ticket-form">
+      <label for="t-name">Full Name</label>
+      <input type="text" id="t-name" name="name" placeholder="Your name" required>
+
+      <label for="t-email">Email</label>
+      <input type="email" id="t-email" name="email" placeholder="Your email" required>
+
+      <label for="t-ride">Which Ride/Event?</label>
+      <select id="t-ride" name="ride">
+        <option value="rollercoaster">Roller Coaster</option>
+        <option value="ferriswheel">Ferris Wheel</option>
+        <option value="carousel">Carousel</option>
+        <option value="live-shows">Live Shows</option>
+      </select>
+
+      <label for="num">Number of Tickets</label>
+      <input type="number" id="num" name="tickets" min="1" max="10" value="1" required>
+
+      <button type="submit" class="btn-submit">Purchase</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 FunLand Amusement Park | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
