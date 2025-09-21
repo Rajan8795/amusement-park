@@ -5,105 +5,154 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>FunLand Amusement Park</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
   <!-- Navbar -->
   <header>
-    <nav class="navbar">
-      <div class="logo">🎡 FunLand</div>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="rides.html">Rides & Events</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="tickets.html">Buy Tickets</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <div class="logo">🎡 Amusement Park</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="rides.html">Events / Rides</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="tickets.html">Tickets</a></li>
+      
+    </ul>
+  </nav>
+</header>
 
-  <!-- Hero -->
+
+  <!-- Hero Section -->
   <section class="hero">
     <div class="hero-text">
-      <h1>Welcome to FunLand</h1>
-      <p>Where excitement meets adventure! 🎠</p>
+     <b><h1>Welcome to Funland</h1> </b>
+      <i> 
+        <p>Experience thrilling rides, magical shows, and unforgettable moments with your loved ones.</p>
+       <p>Dive into a world of laughter and adventure, where every corner holds a new surprise and fun never ends!</p>
+      </i>
       <a href="rides.html" class="btn">Explore Rides</a>
-      <a href="tickets.html" class="btn btn-tickets">Buy Tickets</a>
+      <a href="#tickets" class="btn btn-tickets">Buy Tickets</a>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features">
+    <h2>Why Choose FunLand?</h2>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <i class="fa-solid fa-person-running fa-2x"></i>
+        <h3>Thrilling Adventures</h3>
+        <p>Our roller coasters and rides are designed to give you the ultimate adrenaline rush.</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-wand-magic-sparkles fa-2x"></i>
+        <h3>Family-Friendly Shows</h3>
+        <p>From magic shows to live performances, we have something for every age group.</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-shield-heart fa-2x"></i>
+        <h3>Safety First</h3>
+        <p>We adhere to the highest safety standards to ensure your visit is both fun and secure.</p>
+      </div>
     </div>
   </section>
 
   <!-- About -->
-  <section class="about" id="about">
+  <section class="about">
     <h2>About Us</h2>
-    <p>FunLand is your ultimate destination for thrilling rides, exciting events, and unforgettable memories. Bring your family and friends for a day full of fun!</p>
+   <i> 
+    <p>
+    Welcome to <strong>FunLand Amusement Park</strong> – a magical world where
+    excitement meets adventure! From heart-pounding rollercoasters to charming
+    carousel rides, we’re here to spark joy and create unforgettable memories
+    for families, friends, and thrill-seekers alike.
+  </p>
+    <p>FunLand is your ultimate destination for thrills, fun, and memories. With over 50 rides, 10 live shows, and multiple dining options, you’ll never run out of things to enjoy. Our park spans 50 acres of beautifully landscaped grounds designed to transport you to a world of adventure.</p>
+    <p>
+    We’re not just a theme park — we’re an experience. Join us for special
+    events, VIP tours, and evening fireworks shows that light up the sky. Come
+    for the rides, stay for the memories!
+  </p>
+  </i>
   </section>
+  <!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+  <h2>What Our Visitors Say</h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <p>“Absolutely amazing rides and staff! We had the time of our lives!”</p>
+      <h4>— Priya</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“The park is super clean, safe, and perfect for kids. Highly recommended.”</p>
+      <h4>— John</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“Beautiful scenery and thrilling rollercoasters. Will definitely come back.”</p>
+      <h4>— Meena</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“The food, events, and shows were spectacular. Worth every penny!”</p>
+      <h4>— Ali</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“My kids loved the water rides. Safety measures were top-notch too!”</p>
+      <h4>— Henry</h4>
+    </div>
+    <div class="testimonial-card">
+      <p>“We booked online and everything was seamless. Highly recommended!”</p>
+      <h4>— Jack</h4>
+    </div>
+  </div>
+</section>
 
-  <!-- Testimonials Carousel -->
-  <section class="testimonials" id="testimonials">
-    <h2>What Our Visitors Say</h2>
-    <div class="carousel">
-      <div class="carousel-item active">
-        <p>“Had the best day ever with my family! The roller coaster was amazing!” — Sarah</p>
+
+  <!-- Tickets Section -->
+  <section class="tickets" id="tickets">
+    <h2>Buy Your Tickets</h2>
+    <p>Choose the perfect pass for your adventure!</p>
+    <div class="ticket-grid">
+      <div class="ticket-card">
+        
+  
+        <h3>Day Pass</h3>
+        <p class="price">$29</p>
+        <ul>
+          <li>Unlimited Rides</li>
+          <li>Access to Shows</li>
+          <li>Free Parking</li>
+        </ul>
+        <a href="tickets.html" class="btn">Buy Now</a>
       </div>
-      <div class="carousel-item">
-        <p>“The shows were incredible, and staff was super friendly. Will come again!” — Raj</p>
+      <div class="ticket-card popular">
+        <h3>Family Pack</h3>
+        <p class="price">$99</p>
+        <ul>
+          <li>4 Day Passes</li>
+          <li>Discount on Food</li>
+          <li>Free Souvenir</li>
+        </ul>
+        <a href="tickets.html" class="btn btn-tickets">Buy Now</a>
       </div>
-      <div class="carousel-item">
-        <p>“Very safe, clean, and fun for kids. Our carousel ride was the highlight.” — Meena</p>
+      <div class="ticket-card">
+        <h3>Season Pass</h3>
+        <p class="price">$199</p>
+        <ul>
+          <li>Unlimited Visits</li>
+          <li>Exclusive Events</li>
+          <li>Priority Entry</li>
+        </ul>
+        <a href="tickets.html" class="btn">Buy Now</a>
       </div>
     </div>
   </section>
 
-  <!-- Contact / Footer with Formspree Contact Form -->
-  <section class="contact" id="contact">
-    <h2>Contact Us</h2>
-    <form action="https://formspree.io/f/your_form_id_here" method="POST" class="contact-form">
-      <label for="contact-name">Your Name</label>
-      <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
-
-      <label for="contact-email">Your Email</label>
-      <input type="email" id="contact-email" name="email" placeholder="Enter your email" required>
-
-      <label for="contact-message">Message</label>
-      <textarea id="contact-message" name="message" placeholder="How can we help?" rows="4"></textarea>
-
-      <button type="submit" class="btn-submit">Send Message</button>
-    </form>
-  </section>
-
-  <button class="back-to-top" title="Back to top">↑</button>
-
   <footer>
-    <p>© 2025 FunLand Amusement Park | All Rights Reserved</p>
+    <p>© 2025 FunLand Amusement Park</p>
   </footer>
-
-  <script>
-    // Back to top button
-    const btn = document.querySelector('.back-to-top');
-    window.addEventListener('scroll', () => {
-      if (window.pageYOffset > 300) {
-        btn.classList.add('show');
-      } else {
-        btn.classList.remove('show');
-      }
-    });
-    btn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Simple carousel (auto slide)
-    let carouselIndex = 0;
-    const items = document.querySelectorAll('.carousel-item');
-    function showCarouselItem(index) {
-      items.forEach((el, i) => {
-        el.classList.toggle('active', i === index);
-      });
-    }
-    function autoCarousel() {
-      carouselIndex = (carouselIndex + 1) % items.length;
-      showCarouselItem(carouselIndex);
-    }
-    setInterval(autoCarousel, 4000);
-  </script>
 
 </body>
 </html>

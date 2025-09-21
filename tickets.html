@@ -3,48 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Buy Tickets - FunLand</title>
+  <title>FunLand Tickets</title>
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <nav class="navbar">
-      <div class="logo">🎡 FunLand</div>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="rides.html">Rides & Events</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="tickets.html" class="active">Buy Tickets</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav class="navbar">
+    <div class="logo">🎡Amusement Park</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rides.html">Events & Rides</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="tickets.html" class="active"Tickets></a></li>
+    </ul>
+  </nav>
 
-  <section class="tickets">
-    <h2>Buy Tickets</h2>
-    <form action="https://formspree.io/f/your_ticket_form_id_here" method="POST" class="ticket-form">
-      <label for="t-name">Full Name</label>
-      <input type="text" id="t-name" name="name" placeholder="Your name" required>
 
-      <label for="t-email">Email</label>
-      <input type="email" id="t-email" name="email" placeholder="Your email" required>
 
-      <label for="t-ride">Which Ride/Event?</label>
+<section class="tickets">
+  <h2>Buy Tickets</h2>
+  <form class="ticket-form">
+    <label for="t-name">Full Name</label>
+    <input type="text" id="t-name" placeholder="Your name" required>
+
+    <label for="t-email">Email</label>
+    <input type="email" id="t-email" placeholder="Your email" required>
+
+    <label for="t-ride">Select Ticket Plan</label>
+    <select id="t-ride" name="ride">
+      <option value="day">Day Pass - $29</option>
+      <option value="family">Family Pack - $99</option>
+      <option value="season">Season Pass - $199</option>
+    </select>
+     <label for="t-ride">Which Ride/Event?</label>
       <select id="t-ride" name="ride">
         <option value="rollercoaster">Roller Coaster</option>
         <option value="ferriswheel">Ferris Wheel</option>
         <option value="carousel">Carousel</option>
-        <option value="live-shows">Live Shows</option>
+        <option value="Magic Show">Magic Show</option>
+        <option value="Rocket Rush">Rocket Rush</option>
+        <option value="Jungle Safari Ride
+">Jungle Safari Ride
+      </option>
+        <option value="Merry-go-round">Merry-go-round</option>
+        <option value="Dance of the Fairies">Dance of the Fairies</option>
       </select>
 
-      <label for="num">Number of Tickets</label>
-      <input type="number" id="num" name="tickets" min="1" max="10" value="1" required>
+    <label for="num">Number of Tickets</label>
+    <input type="number" id="num" name="tickets" min="1" value="1">
 
-      <button type="submit" class="btn-submit">Purchase</button>
-    </form>
-  </section>
+    <button type="submit">Purchase</button>
+  </form>
+</section>
 
-  <footer>
-    <p>© 2025 FunLand Amusement Park | All Rights Reserved</p>
-  </footer>
+<section class="ticket-plans">
+  <div class="plan">
+    <h3>Day Pass</h3>
+    <p class="price">$29</p>
+    <ul>
+      <li>Unlimited Rides</li>
+      <li>Access to Shows</li>
+      <li>Free Parking</li>
+    </ul>
+    <button>Buy Now</button>
+  </div>
+  <div class="plan">
+    <h3>Family Pack</h3>
+    <p class="price">$99</p>
+    <ul>
+      <li>4 Day Passes</li>
+      <li>Discount on Food</li>
+      <li>Free Souvenir</li>
+    </ul>
+    <button>Buy Now</button>
+  </div>
+  <div class="plan">
+    <h3>Season Pass</h3>
+    <p class="price">$199</p>
+    <ul>
+      <li>Unlimited Visits</li>
+      <li>Exclusive Events</li>
+      <li>Priority Entry</li>
+    </ul>
+    <button>Buy Now</button>
+  </div>
+</section>
+
 </body>
 </html>
